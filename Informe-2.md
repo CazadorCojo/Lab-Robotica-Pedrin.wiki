@@ -1,4 +1,3 @@
-Welcome to the Informe-2 wiki!
 # Tutorial: primeros pasos en Arduino UNO ejemplos Básicos
 ## Laboratorio Tópicos de la Especialidad: Robótica 
 ### by CazadorCojo73
